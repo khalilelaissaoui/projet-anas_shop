@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anas Shop</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <img src="logo.png" alt="Anas Shop Logo" onerror="this.src='https://via.placeholder.com/150x55?text=ANAS+SHOP'">
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+        <div class="navbar-nav ms-auto">
+          <a class="nav-link text-white d-inline" href="#accueil">Accueil</a>
+          <span class="text-white d-none d-lg-inline mx-2">|</span>
+          <a class="nav-link text-white d-inline" href="#produits">Produits</a>
+          <span class="text-white d-none d-lg-inline mx-2">|</span>
+          <a class="nav-link text-white d-inline" href="#contact">Contact</a>
+        </div>
+    </div>
+  </div>
+</nav>
+
+<section class="hero d-flex align-items-center justify-content-center" id="accueil">
+  <div data-aos="zoom-in">
+    <h1>Bienvenue chez Anas Shop</h1>
+    <p>Des lunettes modernes et élégantes</p>
+  </div>
+</section>
+
+<section class="container my-5" id="produits">
+  <div class="content-wrapper p-4 p-md-5 shadow-lg">
+    <h2 class="text-center mb-5" data-aos="fade-down">Nos lunettes</h2>
+
+    <div class="row g-4">
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="product-card">
+          <img src="https://butterflymag.com/wp-content/uploads/675cbf0acbd28.jpg" alt="Lunettes Classiques">
+          <div class="p-3 text-center">
+            <h5>Lunettes Classiques</h5>
+            <p class="fw-bold text-primary">850 MAD</p>
+            <button class="btn btn-dark btn-sm w-100">Acheter</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="product-card">
+          <img src="https://tse4.mm.bing.net/th/id/OIP.Mm5l4FOztzJA2TfNwGDYOAHaEg?pid=Api&P=0&h=180" alt="Lunettes Soleil">
+          <div class="p-3 text-center">
+            <h5>Lunettes Soleil</h5>
+            <p class="fw-bold text-primary">1200 MAD</p>
+            <button class="btn btn-dark btn-sm w-100">Acheter</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+        <div class="product-card">
+          <img src="https://archzine.fr/wp-content/uploads/2017/02/monture-de-lunette-de-vue-femme-qui-compl%C3%A8te-le-look-%C3%A9l%C3%A9gant.jpg" alt="Lunettes Moderne">
+          <div class="p-3 text-center">
+            <h5>Lunettes Moderne</h5>
+            <p class="fw-bold text-primary">950 MAD</p>
+            <button class="btn btn-dark btn-sm w-100">Acheter</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="py-5">
+  <div class="container">
+    <div class="contact-box p-4 p-md-5 mx-auto shadow" data-aos="flip-up">
+      <h2 class="text-center mb-4">Contact</h2>
+      <form>
+        <div class="mb-3">
+          <input type="text" class="form-control" placeholder="Nom complet" required>
+        </div>
+        <div class="mb-3">
+          <input type="email" class="form-control" placeholder="Email" required>
+        </div>
+        <div class="mb-3">
+          <textarea class="form-control" rows="4" placeholder="Votre message" required></textarea>
+        </div>
+        <div class="text-center">
+          <button type="submit" class="btn btn-primary px-5">Envoyer</button>
+        </div>
+      </form>
+      <div class="mt-4 text-center">
+        <p>Email: anas.shop@email.com</p>
+        <p>Tél: 06 00 00 00 00</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="text-center py-4">
+  © 2026 Anas Shop
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({ duration: 1000, once: true });
+</script>
+
+</body>
+</html>
